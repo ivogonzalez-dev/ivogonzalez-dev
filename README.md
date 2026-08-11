@@ -1,16 +1,72 @@
-## Hi there 👋
+# 👋 Hola, soy Ivo González
 
-<!--
-**ivogonzalez-dev/ivogonzalez-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Técnico Superior en Desarrollo de Software**  
+🌐 **Desarrollo Web**
 
-Here are some ideas to get you started:
+Actualmente estoy finalizando mi formación en Desarrollo de Software y
+trabajando en proyectos web para seguir fortaleciendo mis conocimientos
+en programación, bases de datos y desarrollo de aplicaciones.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tecnologías
+
+### Frontend
+- HTML5
+- CSS3
+- JavaScript
+
+### Backend
+- PHP
+- Java
+
+### Bases de datos
+- PostgreSQL
+- MySQL
+- SQL
+
+### Herramientas
+- Visual Studio Code
+- Git
+- GitHub
+- Docker
+- DBeaver
+
+---
+
+## 🚀 Proyectos
+
+### 🎣 Excursiones Don Osvaldo
+Sitio web para una empresa familiar de excursiones de pesca.
+
+**Tecnologías:** HTML, CSS, JavaScript, PHP y base de datos.
+
+### 🛒 Tremendo Store
+Sistema de gestión de pedidos y stock para un emprendimiento.
+
+**Tecnologías:** HTML, CSS, JavaScript, PHP y PostgreSQL.
+
+### 📚 Proyectos académicos
+Trabajos y proyectos desarrollados durante mi formación en Desarrollo de Software.
+
+---
+
+## 🎯 Actualmente
+
+- 🌐 Desarrollando proyectos web
+- 🗄️ Profundizando mis conocimientos en bases de datos
+- 💻 Practicando Git y GitHub
+- 🚀 Construyendo mi portfolio profesional
+
+---
+
+## 📫 Contacto
+
+📧 Email: [tu-email]
+
+💼 LinkedIn: [tu-LinkedIn]
+
+---
+
+⭐ Gracias por visitar mi perfil.
+
