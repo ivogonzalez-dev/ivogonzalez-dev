@@ -62,7 +62,7 @@ Trabajos y proyectos desarrollados durante mi formación en Desarrollo de Softwa
 
 ## 📫 Contacto
 
-📧 Email: [tu-email]
+📧 Email: ivo.gonzalez200@gamil.com
 
 💼 LinkedIn: [tu-LinkedIn]
 
